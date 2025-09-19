@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+opencv-python
+matplotlib
+flask
+opencv-python
+scikit-learn
+numpy
+pandas
